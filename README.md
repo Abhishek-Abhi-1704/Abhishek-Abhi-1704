@@ -21,7 +21,7 @@ Bengaluru, India.
 - E-commerce Product Management System
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/abhishek-r-ba4b12294/)
+- LinkedIn: [Abhishek R](https://www.linkedin.com/in/abhishek-r-ba4b12294/)
 
 <!--
 **Abhishek-Abhi-1704/Abhishek-Abhi-1704** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
